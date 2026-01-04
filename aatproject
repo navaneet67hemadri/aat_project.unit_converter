@@ -1,0 +1,198 @@
+#include <stdio.h>
+
+int main() {
+    int choice;
+    double input, result;
+
+    printf("\n Unit Conversion Program\n");
+
+    printf("\n Temperature Conversions \n");
+    printf("1. Celsius to Fahrenheit\n");
+    printf("2. Fahrenheit to Celsius\n");
+    printf("3. Celsius to Kelvin\n");
+    printf("4. Kelvin to Celsius\n");
+    printf("5. Fahrenheit to Kelvin\n");
+    printf("6. Kelvin to Fahrenheit\n");
+
+    printf("\n Length Conversions \n");
+    printf("7. Kilometers to Miles\n");
+    printf("8. Miles to Kilometers\n");
+    printf("9. Meters to Centimeters\n");
+    printf("10. Centimeters to Meters\n");
+    printf("11. Meters to Millimeters\n");
+    printf("12. Millimeters to Meters\n");
+    printf("13. Meters to Micrometers\n");
+    printf("14. Micrometers to Meters\n");
+    printf("15. Centimeters to Millimeters\n");
+    printf("16. Millimeters to Centimeters\n");
+    printf("17. Centimeters to Micrometers\n");
+    printf("18. Micrometers to Centimeters\n");
+    printf("19. Centimeters to Inches\n");
+    printf("20. Inches to Centimeters\n");
+
+    printf("\n Mass Conversions \n");
+    printf("21. Kilograms to Grams\n");
+    printf("22. Grams to Kilograms\n");
+    printf("23. Kilograms to Pounds\n");
+    printf("24. Pounds to Kilograms\n");
+
+    printf("\n Volume Conversions \n");
+    printf("25. Liters to Milliliters\n");
+    printf("26. Milliliters to Liters\n");
+
+    printf("\n Area Conversions \n");
+    printf("27. Square Meters to Square Feet\n");
+    printf("28. Square Feet to Square Meters\n");
+
+    printf("\n Time Conversions \n");
+    printf("29. Hours to Minutes\n");
+    printf("30. Minutes to Hours\n");
+    printf("31. Minutes to Seconds\n");
+    printf("32. Seconds to Minutes\n");
+    printf("33. Hours to Seconds\n");
+    printf("34. Seconds to Hours\n");
+
+    printf("\nAngle Conversions \n");
+    printf("35. Degrees to Radians\n");
+    printf("36. Radians to Degrees\n");
+    printf("37. Degrees to Gradians\n");
+    printf("38. Gradians to Degrees\n");
+
+    printf("\n Speed Conversions \n");
+    printf("39. Kilometers per hour to Meters per second\n");
+    printf("40. Meters per second to Kilometers per hour\n");
+    printf("41. Miles per hour to Kilometers per hour\n");
+    printf("42. Kilometers per hour to Miles per hour\n");
+    printf("43. Knots to Miles per hour\n");
+    printf("44. Miles per hour to Knots\n");
+
+    printf("\nEnter your choice: ");
+    scanf("%d", &choice);
+
+    printf("You selected option %d.\n", choice);
+    printf("Enter the value to convert: ");
+    scanf("%lf", &input);
+
+    switch(choice) {
+        
+        case 1: result = (input * 9.0/5.0) + 32; printf("%.2f °C = %.2f °F\n", input, result);
+        break;
+        case 2: result = (input - 32) * 5.0/9.0; printf("%.2f °F = %.2f °C\n", input, result); 
+        break;
+        case 3: result = input + 273.15; printf("%.2f °C = %.2f K\n", input, result); 
+        break;
+        case 4: result = input - 273.15; printf("%.2f K = %.2f °C\n", input, result);
+        break;
+        case 5: result = ((input - 32) * 5.0/9.0) + 273.15; printf("%.2f °F = %.2f K\n", input, result);
+        break;
+        case 6: result = ((input - 273.15) * 9.0/5.0) + 32; printf("%.2f K = %.2f °F\n", input, result);
+        break;
+
+        
+        case 7: result = input * 0.621371; printf("%.2f km = %.2f miles\n", input, result);
+        break;
+        case 8: result = input / 0.621371; printf("%.2f miles = %.2f km\n", input, result);
+        break;
+        case 9: result = input * 100; printf("%.2f m = %.2f cm\n", input, result); 
+        break;
+        case 10: result = input / 100; printf("%.2f cm = %.2f m\n", input, result); 
+        break;
+        case 11: result = input * 1000; printf("%.2f m = %.2f mm\n", input, result);
+        break;
+        case 12: result = input / 1000; printf("%.2f mm = %.2f m\n", input, result); 
+        break;
+        case 13: result = input * 1000000; printf("%.2f m = %.2f µm\n", input, result);
+        break;
+        case 14: result = input / 1000000; printf("%.2f µm = %.6f m\n", input, result);
+        break;
+        case 15: result = input * 10; printf("%.2f cm = %.2f mm\n", input, result); 
+        break;
+        case 16: result = input / 10; printf("%.2f mm = %.2f cm\n", input, result); 
+        break;
+        case 17: result = input * 10000; printf("%.2f cm = %.2f µm\n", input, result);
+        break;
+        case 18: result = input / 10000; printf("%.2f µm = %.6f cm\n", input, result);
+        break;
+        case 19: result = input / 2.54; printf("%.2f cm = %.2f inches\n", input, result);
+        break;
+        case 20: result = input * 2.54; printf("%.2f inches = %.2f cm\n", input, result);
+        break;
+
+        
+        case 21: result = input * 1000; printf("%.2f kg = %.2f g\n", input, result);
+        break;
+        case 22: result = input / 1000; printf("%.2f g = %.2f kg\n", input, result); 
+        break;
+        case 23: result = input * 2.20462; printf("%.2f kg = %.2f lbs\n", input, result);
+        break;
+        case 24: result = input / 2.20462; printf("%.2f lbs = %.2f kg\n", input, result);
+        break;
+
+        
+        case 25: result = input * 1000; printf("%.2f L = %.2f mL\n", input, result);
+        break;
+        case 26: result = input / 1000; printf("%.2f mL = %.2f L\n", input, result);
+        break;
+
+        
+        case 27: result = input * 10.7639; printf("%.2f m² = %.2f ft²\n", input, result); 
+        break;
+        case 28: result = input / 10.7639; printf("%.2f ft² = %.2f m²\n", input, result); 
+        break;
+
+        
+        case 29: result = input * 60; printf("%.2f hours = %.2f minutes\n", input, result); break;
+        case 30: result = input / 60; printf("%.2f minutes = %.2f hours\n", input, result); break;
+        case 31: result = input * 60; printf("%.2f minutes = %.2f seconds\n", input, result); break;
+        case 32: result = input / 60; printf("%.2f seconds = %.2f minutes\n", input, result); break;
+        case 33: result = input * 3600; printf("%.2f hours = %.2f seconds\n", input, result); break;
+        case 34: result = input / 3600; printf("%.2f seconds = %.6f hours\n", input, result); break;
+
+        
+        case 35: result = input * 3.141592653589793 / 180; 
+                 printf("%.2f° = %.6f radians\n", input, result); 
+                 break;
+
+        case 36: result = input * 180 / 3.141592653589793; 
+                 printf("%.6f radians = %.2f°\n", input, result); 
+                 break;
+
+        case 37: result = input * (200.0/180.0); 
+                 printf("%.2f° = %.2f gradians\n", input, result); 
+                 break;
+
+        case 38: result = input * (180.0/200.0); 
+                 printf("%.2f gradians = %.2f°\n", input, result); 
+                 break;
+
+        
+        case 39: result = input * (1000.0/3600.0); 
+                 printf("%.2f km/h = %.2f m/s\n", input, result); 
+                 break;
+
+        case 40: result = input * 3.6; 
+                 printf("%.2f m/s = %.2f km/h\n", input, result); 
+                 break;
+
+        case 41: result = input * 1.60934; 
+                 printf("%.2f mph = %.2f km/h\n", input, result); 
+                 break;
+
+        case 42: result = input / 1.60934; 
+                 printf("%.2f km/h = %.2f mph\n", input, result); 
+                 break;
+
+        case 43: result = input * 1.15078; 
+                 printf("%.2f knots = %.2f mph\n", input, result); 
+                 break;
+
+        case 44: result = input / 1.15078; 
+                 printf("%.2f mph = %.2f knots\n", input, result); 
+                 break;
+
+        default:
+            printf("Invalid choice! Please try again.\n");
+    }
+
+    return 0;
+}
